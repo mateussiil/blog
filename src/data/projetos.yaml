@@ -12,8 +12,8 @@
   themes: [arquitetura, dados, ia]
   url: "https://www.vizin.mateussiil.com.br/"
   icon: "/images/projetos/vizin.svg"
-  desc: "Avalia bairros de São Luís cruzando notícias locais, comodidades urbanas e imóveis."
-  descEn: "Rates neighbourhoods in São Luís by combining local news, urban amenities and real-estate listings."
+  desc: "Ajuda a escolher onde morar em São Paulo e outras cidades: coleta notícias locais, comodidades urbanas e anúncios de imóveis e cruza tudo numa avaliação por bairro."
+  descEn: "Helps you choose where to live in São Paulo and other cities: collects local news, urban amenities and real-estate listings and combines them into a rating for each neighbourhood."
 
 - id: recorder
   order: 2
@@ -45,8 +45,8 @@
   order: 5
   name: "Fuçador"
   themes: [ia, devex]
-  desc: "Revisa meus projetos toda semana e propõe melhorias num backlog versionado."
-  descEn: "Reviews my projects every week and proposes improvements into a versioned backlog."
+  desc: "Todo domingo revisa os repositórios que mantenho e propõe melhorias de performance, arquitetura, código, produto e IA num backlog versionado. Sugestão ignorada vira persistente e sobe na fila. O que entra, eu decido."
+  descEn: "Every Sunday it reviews the repositories I maintain and proposes performance, architecture, code, product and AI improvements into a versioned backlog. Ignored suggestions become persistent and move up the queue. I decide what gets in."
 
 - id: dash
   order: 6
